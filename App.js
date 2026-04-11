@@ -10,9 +10,9 @@ const Stack = createNativeStackNavigator();
 
 export default function App() {
   const exercises = [
-    { id: '1', name: 'Push Ups', type: 'reps', suggested: 'Jumping Jacks' },
+    { id: '1', name: 'Push Ups', type: 'reps', suggested: 'Running' },
     { id: '2', name: 'Sit Ups', type: 'reps', suggested: 'Plank' },
-    { id: '3', name: 'Jumping Jacks', type: 'duration', suggested: 'Push Ups' },
+    { id: '3', name: 'Running', type: 'duration', suggested: 'Push Ups' },
     { id: '4', name: 'Plank', type: 'duration', suggested: 'Sit Ups' }
   ];
 
